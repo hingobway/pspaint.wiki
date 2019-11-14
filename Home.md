@@ -20,4 +20,10 @@ The functions:
 
 # The Plan
 
-(schedule, things to do, etc)
+<!-- (schedule, things to do, etc) -->
+
+1. Design a finger target
+1. Get tracking working
+1. Plan out UI
+1. Build UI
+1. Add more changes
